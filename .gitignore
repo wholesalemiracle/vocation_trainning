@@ -1,0 +1,23 @@
+# Python
+.venv/
+.venv-py313/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+dist/
+
+# Runtime
+*.db
+chroma_db/
+uploads/
+
+# IDE
+.idea/
+.vscode/
+
+# Temp
+~$*
+*.tmp
